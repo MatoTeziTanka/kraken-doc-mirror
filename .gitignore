@@ -1,0 +1,10 @@
+# Runtime data
+data/kraken/*.md
+data/kraken/hashes.manifest
+!data/kraken/CHANGELOG.md
+
+# Logs
+logs/
+
+# OS
+.DS_Store
